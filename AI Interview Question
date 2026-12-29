@@ -1,1 +1,98 @@
-
+1.Your RAG application currently uses OpenAI embeddings, but the organization wants to migrate to another embedding model. 
+  How would you migrate the embedding pipeline and vector database without disrupting the application?
+  
+2. Your end-to-end GenAI project architecture
+3. RAG vs Agentic AI.
+4. LangChain vs LangGraph: when to use each
+5. What MCP is and how it works internally
+6. Processing PDFs with images, tables and charts
+7. Improving retrieval quality in a RAG pipeline
+7. RBAC in an enterprise RAG application
+8. Securing FastAPI endpoints
+9. How multiple agents communicate and share memory
+10. Why multiple agents instead of a single agent
+11. Handling large-scale RAG applications
+12. Evaluating RAG responses and reducing hallucinations
+13. RAG vs fine-tuning: when to choose each
+14. Transformer architecture and self-attention
+15. Deploying GenAI apps with Docker and Kubernetes
+16. Optimizing token consumption in a production agentic system
+17. GET, POST, PUT, PATCH and DELETE: where to use each
+18. FastAPI vs Flask: key differences and when to pick which
+19. How Python decorators work internally, plus writing a custom one
+20. Managing API keys and credentials securely in production
+21. Authentication and authorization for a GenAI-powered API
+22. Design a resume-matching system: parse resumes and JDs, find skills, score and rank candidates
+23. LangChain vs LangGraph, and when LangGraph wins
+25. A document changes after it is in the vector DB: update its embeddings and remove stale chunks
+26. The full RAG pipeline, from ingestion to answer, and how to evaluate it
+27. Designing an Agentic AI application: LangGraph, CrewAI or something else, and why
+28. Python: remove duplicates from a list while preserving order
+29. Explain the Transformer architecture. What happens when you change the number of encoder or decoder layers?
+30. How does RAG work end-to-end, and why do we need a vector database?
+31. How do you decide the chunk size and chunk overlap when building a RAG pipeline?
+32. How does BERT work, and what are its limitations compared with decoder-only LLMs?
+33. What is the difference between fine-tuning, prompt engineering, and RAG? When would you use each?
+34. How do you evaluate an ML model? Explain precision, recall, F1-score, and ROC-AUC.
+35. How do you deploy an ML model using FastAPI and Docker, and how would you monitor it in production?
+36. How would you reduce hallucinations and improve the reliability of an LLM-based application?
+37. Walk me through an AI/ML project you developed, including its architecture, data pipeline, model selection, and deployment.
+38. How would you build a production-ready RAG application that handles thousands of documents?
+38. Write Python code to find the second-largest element in a list. Explain the time and space complexity.
+39. Suppose your deployed model's prediction accuracy suddenly drops. How would you investigate and resolve the issue?
+40. End-to-end RAG and where it usually fails
+41. Chunking strategy, chunk size and overlap
+42. Choosing an embedding model for a domain
+43. FAISS vs Chroma vs Pinecone
+44. Retrieval evaluation: recall@k and MRR
+45. Prompt chaining vs agents
+46. Reducing hallucinations in a customer chatbot
+47. Your GenAI project architecture
+48. Deployment, latency and cost per query
+49. A client who wants 100% accurate LLM answers
+50. The end-to-end lifecycle of a data science project
+51. Supervised vs unsupervised learning
+52. How common ML algorithms work
+53. Generative AI vs traditional ML
+54. The architecture of a RAG application
+55. Python and SQL in your AI projects
+56. The GenAI projects on your resume
+57. An enterprise-level GenAI application, end to end
+58. A RAG solution with Azure OpenAI, LangChain and a vector database
+59. Integrating APIs and external systems
+60. Designing a multi-agent AI workflow
+61. Scaling GenAI applications in the cloud
+62. Prompt engineering and reliable LLM responses
+63. RAG over regulatory and compliance documents
+64. Source citations on every LLM answer
+65. Data privacy with external LLM APIs
+66. Precision vs recall in fraud detection
+67. Detecting and handling model drift
+68. Evaluating a financial-report summarizer
+69. An agent for analyst queries over internal research
+70. Model risk management and audit for GenAI
+71. Logging and tracing every agent decision
+72. Traditional ML vs Deep Learning
+73. Types of ML algorithms
+74. How Transformers work, and why attention matters
+75. Fine-tuning vs RAG: when to choose each
+76. The complete lifecycle of a RAG pipeline
+77. Document chunking and embedding generation
+78. A GenAI project implemented end-to-end
+79. Designing an enterprise-grade RAG application
+80. Vector vs keyword vs hybrid search
+81. Evaluating RAG performance
+82. What causes hallucinations, and how to reduce them
+83. Conversational memory in an LLM application
+84. Building an AI agent with LangGraph
+85. API failures, retries, latency and token limits in production
+86. Protecting an enterprise GenAI app against prompt injection
+87. GenAI projects and RAG fundamentals
+88. Embeddings, vector databases, and chunking
+89. LangChain vs. LangGraph
+90. AI agents and tool calling
+91. Python coding and Pandas
+92. Hybrid search and RAG evaluation
+93. Hallucination reduction and multi-agent systems
+94. FastAPI, security, and scalability
+95. LLMOps, latency optimization, and production monitoring
